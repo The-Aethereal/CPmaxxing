@@ -1,8 +1,11 @@
 
 <!-- cf-sync -->
 # Competitive Programming Solutions
+## Profiles
 
-Synced automatically by SolveBase.
+[![Codeforces](https://img.shields.io/badge/Codeforces-Profile-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/TheAethereal)
+[![LeetCode](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/S2053dwfHa/)
+[![CodeChef](https://img.shields.io/badge/CodeChef-Profile-5B4638?style=for-the-badge&logo=codechef&logoColor=white)](https://www.codechef.com/users/TheAethereal)
 
 **Total solved: 4**
 

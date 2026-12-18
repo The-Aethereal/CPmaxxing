@@ -4,17 +4,18 @@
 
 Synced automatically by SolveBase.
 
-**Total solved: 2**
+**Total solved: 3**
 
 ## Codeforces
 
 Solutions by [TheAethereal](https://codeforces.com/profile/TheAethereal), organized by difficulty rating.
 
-**Solved: 1**
+**Solved: 2**
 
 | Difficulty | Solved |
 | --- | --- |
 | [1200](./codeforces/1200) | 1 |
+| [1700](./codeforces/1700) | 1 |
 
 
 ## LeetCode

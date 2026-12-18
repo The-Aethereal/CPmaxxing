@@ -4,7 +4,7 @@
 
 Synced automatically by SolveBase.
 
-**Total solved: 3**
+**Total solved: 4**
 
 ## Codeforces
 
@@ -22,11 +22,12 @@ Solutions by [TheAethereal](https://codeforces.com/profile/TheAethereal), organi
 
 Solutions organized by primary topic folder.
 
-**Solved: 1**
+**Solved: 2**
 
 | Topic | Solved |
 | --- | --- |
 | [easy](./leetcode/easy/0160-intersection-of-two-linked-lists) | 1 |
+| [two-pointers](./leetcode/two-pointers) | 1 |
 
 
 ## CSES

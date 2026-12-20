@@ -4,19 +4,19 @@
 
 Synced automatically by SolveBase.
 
-**Total solved: 6**
+**Total solved: 7**
 
 ## Codeforces
 
 Solutions by [TheAethereal](https://codeforces.com/profile/TheAethereal), organized by difficulty rating.
 
-**Solved: 4**
+**Solved: 5**
 
 | Difficulty | Solved |
 | --- | --- |
 | [1200](./codeforces/1200) | 1 |
 | [1300](./codeforces/1300) | 1 |
-| [1600](./codeforces/1600) | 1 |
+| [1600](./codeforces/1600) | 2 |
 | [1700](./codeforces/1700) | 1 |
 
 

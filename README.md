@@ -4,20 +4,20 @@
 
 Synced automatically by SolveBase.
 
-**Total solved: 14**
+**Total solved: 15**
 
 ## Codeforces
 
 Solutions by [TheAethereal](https://codeforces.com/profile/TheAethereal), organized by difficulty rating.
 
-**Solved: 12**
+**Solved: 13**
 
 | Difficulty | Solved |
 | --- | --- |
 | [1200](./codeforces/1200) | 2 |
 | [1300](./codeforces/1300) | 1 |
 | [1400](./codeforces/1400) | 1 |
-| [1500](./codeforces/1500) | 1 |
+| [1500](./codeforces/1500) | 2 |
 | [1600](./codeforces/1600) | 3 |
 | [1700](./codeforces/1700) | 3 |
 | [1900](./codeforces/1900) | 1 |
@@ -68,5 +68,5 @@ Solutions organized by difficulty level.
 | — | 0 |
 
 
-_Last updated: 2026-12-21_
+_Last updated: 2026-12-22_
 <!-- /cf-sync -->

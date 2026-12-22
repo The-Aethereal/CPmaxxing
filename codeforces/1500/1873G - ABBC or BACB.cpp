@@ -14,37 +14,13 @@ using namespace std;
 #define all(x) (x).begin(), (x).end()
 #define maxi(v) *max_element(all(v))
 #define mini(v) *min_element(all(v))
-#define vi(v,n) vector<ll> v(n); for(ll i=0;i<n;i++){cin>>v[i];}
-#define vin ll n; cin>>n; vector<ll> v(n); for(ll i=0;i<n;i++){cin>>v[i];}
-#define fr(i,k,n) for(ll i=k;i<n;i++)
+#define vi(v,n) vector<ll> v(n); for(ll i=0; i<n; i++){cin>>v[i];}
+#define vin ll n; cin>>n; vector<ll> v(n); for(ll i=0; i<n; i++){cin>>v[i];}
+#define fr(i,k,n) for(ll i=k;i<n; i++)
 #define fast ios::sync_with_stdio(false); cin.tie(nullptr); cout.tie(nullptr);
 #define rall(x) (x).rbegin(), (x).rend()
-void solve(){
-    string s;cin>>s;
-    ll n=s.size();
-    ll tot=0;
-    for(ll i=0;i<n;i++)if(s[i]=='A')tot++;
-    ll prev=-1;
-    ll mn=1e9;
-    for(ll i=0;i<n;i++)if(s[i]=='B'){
-        if(prev==-1){
-            ll len=i;
-            if(len<mn)mn=len;
-        }else{
-            ll len=i-prev-1;
-            if(len<mn)mn=len;
-        }
-        prev=i;
-    }
-    if(prev!=-1){
-        ll len=n-1-prev;
-        if(len<mn)mn=len;
-        ll ans=tot-mn;
-        cout<<ans<<endl;
-    }else{
-        cout<<0<<endl;
-    }
-}
+
+void solve();
 signed main(){
     fast
     ll T=1;
@@ -53,4 +29,28 @@ signed main(){
         solve();
     }
     return 0;
+}
+
+void solve(){
+    string s;
+    cin>>s;
+    ll n=s.size();
+    vec v;
+    ll c=0,tot=0;
+    fr(i,0,n){
+        if(s[i]=='A'){
+            c++;
+            tot++;
+        }else{
+            v.pb(c);
+            c=0;
+        }
+    }
+    v.pb(c);
+    ll mn=mini(v);
+    ll ans=tot-mn;
+    if(ans<0){
+        ans=0;
+    }
+    cout<<ans<<endl;
 }

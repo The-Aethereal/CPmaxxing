@@ -4,13 +4,13 @@
 
 Synced automatically by SolveBase.
 
-**Total solved: 19**
+**Total solved: 20**
 
 ## Codeforces
 
 Solutions by [TheAethereal](https://codeforces.com/profile/TheAethereal), organized by difficulty rating.
 
-**Solved: 17**
+**Solved: 18**
 
 | Difficulty | Solved |
 | --- | --- |
@@ -21,6 +21,7 @@ Solutions by [TheAethereal](https://codeforces.com/profile/TheAethereal), organi
 | [1600](./codeforces/1600) | 7 |
 | [1700](./codeforces/1700) | 3 |
 | [1900](./codeforces/1900) | 1 |
+| [Unrated](./codeforces/Unrated) | 1 |
 
 
 ## LeetCode
